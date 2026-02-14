@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selasar Madina Bekasi | Townhouse Islami di Bekasi Kota</title>
+
+<meta property="og:title" content="Selasar Madina Bekasi - Townhouse Islami Strategis">
+<meta property="og:description" content="Hunian Syariah Tanpa Riba di Pusat Kota Bekasi. Bangun keluarga sakinah mulai dari sini.">
+<meta property="og:image" content="Disini.jpg">
+<meta property="og:type" content="website">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root{
+  --primary:#14532d;
+  --light:#f0fdf4;
+  --accent:#f59e0b;
+  --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Poppins,sans-serif; scroll-behavior: smooth;}
+body{color:#333;line-height:1.6; overflow-x: hidden; background: #fafafa;}
+
+/* HEADER */
+header{
+  position:fixed;top:0;width:100%;z-index:999;
+  background:rgba(20, 83, 45, 0.95); backdrop-filter: blur(10px); color:#fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.header-wrap{
+  max-width:1200px;margin:auto;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 20px;
+}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-weight:500; transition: var(--transition)}
+nav a:hover{color: var(--accent)}
+nav a.cta{background:var(--accent);color:#14532d;padding:8px 18px;border-radius:20px; font-weight: 700;}
+
+/* HERO SECTION */
+.hero-combined {
+  margin-top: 60px;
+  position: relative;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero-bg {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: url('Disini.jpg') center/cover no-repeat;
+  z-index: 1;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(rgba(20, 83, 45, 0.85), rgba(20, 83, 45, 0.4));
+  z-index: 2;
+}
+.hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 900px;
+  padding: 40px 20px;
+}
+.hero-content h2 { font-weight: 400; font-size: 1.2rem; letter-spacing: 3px; color: var(--accent); margin-bottom: 10px; }
+.hero-content h1 { font-size: 3rem; line-height: 1.2; margin-bottom: 20px; text-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+.hero-content p { font-size: 1.3rem; max-width: 750px; margin: 0 auto 35px; font-weight: 300; line-height: 1.5; }
+
+/* PROMO FLYER - POSISI STRATEGIS */
+.promo-section { padding: 80px 20px; text-align: center; background: #fff; }
+.promo-section h2 { color: var(--primary); margin-bottom: 30px; font-size: 2.2rem; }
+.promo-section img { 
+  max-width: 850px; width: 100%; border-radius: 20px; cursor: pointer; 
+  box-shadow: 0 25px 60px rgba(0,0,0,.15); transition: var(--transition);
+}
+.promo-section img:hover { transform: scale(1.02); }
+
+/* UNIT CARDS */
+.section h2 { text-align: center; color: var(--primary); margin-bottom: 50px; font-size: 2.4rem; }
+.unit-grid { max-width: 1150px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 0 20px; }
+.unit { 
+  background: #fff; border-radius: 20px; overflow: hidden; 
+  box-shadow: 0 10px 30px rgba(0,0,0,.05); transition: var(--transition); cursor: pointer;
+}
+.unit:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,.1); }
+.unit img { width: 100%; transition: var(--transition); display: block; }
+.unit .content { padding: 30px; }
+.unit h3 { color: var(--primary); font-size: 1.5rem; margin-bottom: 10px; }
+.price { font-weight: 700; color: var(--primary); font-size: 1.4rem; margin-bottom: 15px; }
+.unit ul { list-style: none; color: #555; font-size: 0.95rem; }
+.unit ul li { margin-bottom: 8px; }
+
+/* MENGAPA PILIH (SECTION TEKS) */
+.features-container { background: var(--light); padding: 80px 20px; }
+.features-title { text-align: center; color: #333; font-size: 2rem; margin-bottom: 50px; font-weight: 700; }
+.features-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.feature-card { background: #fff; border-radius: 15px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); transition: var(--transition); }
+.feature-card:hover { transform: translateY(-5px); }
+.feature-card h4 { font-size: 1.3rem; margin-bottom: 20px; color: #222; font-weight: 700; }
+.feature-card ul { list-style: none; }
+.feature-card ul li { margin-bottom: 12px; font-size: 1.05rem; display: flex; align-items: flex-start; }
+.feature-card ul li span { margin-right: 10px; color: #25d366; font-weight: bold; }
+
+/* LIGHTBOX ZOOM */
+#lightbox {
+  position: fixed; z-index: 10000; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.92); display: none; justify-content: center; align-items: center;
+  backdrop-filter: blur(8px); cursor: zoom-out; opacity: 0; transition: opacity 0.3s ease;
+}
+#lightbox.active { display: flex; opacity: 1; }
+#lightbox img { max-width: 90%; max-height: 85%; border-radius: 8px; transform: scale(0.9); transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+#lightbox.active img { transform: scale(1); }
+
+/* FLOATING WA */
+.floating-wa {
+  position: fixed; bottom: 30px; right: 30px; z-index: 999;
+  background: #25d366; color: #fff; width: 65px; height: 65px;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 32px; box-shadow: 0 10px 25px rgba(37,211,102,0.4);
+  text-decoration: none; transition: var(--transition);
+  animation: pulse 2s infinite;
+}
+.floating-wa:hover { transform: scale(1.1) rotate(5deg); background: #20ba5a; }
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37,211,102, 0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(37,211,102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37,211,102, 0); }
+}
+
+/* FOOTER */
+footer { background: #0f172a; color: #fff; text-align: center; padding: 60px 20px; }
+.footer-slogan { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin-bottom: 15px; display: block; line-height: 1.4; }
+.footer-text { color: #cbd5e1; font-size: 1.05rem; max-width: 600px; margin: 0 auto 30px; }
+.copyright { border-top: 1px solid #1e293b; padding-top: 25px; font-size: 0.85rem; color: #64748b; }
+
+/* FORM SURVEY */
+.form-wrap {
+  max-width: 650px; margin: auto; background: #fff; padding: 45px; border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.1);
+}
+.form-wrap h2 { margin-bottom: 30px; font-size: 2rem; color: var(--primary); }
+.form-wrap input, .form-wrap textarea {
+  width: 100%; padding: 16px; margin-bottom: 18px; border-radius: 12px; border: 1.5px solid #e2e8f0; font-size: 1rem;
+}
+.form-wrap button {
+  width: 100%; padding: 18px; background: var(--primary); color: #fff; border: none;
+  border-radius: 12px; font-weight: 700; font-size: 1.1rem; cursor: pointer; transition: var(--transition);
+}
+
+@media(max-width:768px){
+  .hero-content h1 { font-size: 2.2rem; }
+  nav { display: none; }
+  .floating-wa { bottom: 20px; right: 20px; width: 55px; height: 55px; font-size: 26px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-wrap">
+    <strong>Mitra <span style="color:#f59e0b">Thayibah</span></strong>
+    <nav>
+      <a href="#promo">Promo</a>
+      <a href="#tipe">Pilihan Tipe</a>
+      <a href="#survey" class="cta">Jadwalkan Survey</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero-combined">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h2>SELASAR MADINA BEKASI</h2>
+    <h1>TOWNHOUSE ISLAMI DI BEKASI KOTA</h1>
+    <p>Di Sini Rumah Bukan Cuma Tempat Tinggal. Tapi Tempat Untuk Membangun Keluarga Sakinah dan Privilege untuk Masa Depan Keluarga.</p>
+    <a class="cta" style="background:#25d366; color:white; padding:18px 40px; border-radius:50px; text-decoration:none; font-weight:700; display:inline-block;"
+       href="https://wa.me/628156743843?text=Assalamu'alaikum%20Admin%20Selasar%20Madina%20Bekasi,%20saya%20tertarik%20dengan%20unitnya.%20Mohon%20info%20detail%20dan%20jadwal%20survey." target="_blank">
+       KONSULTASI SEKARANG
+    </a>
+  </div>
+</section>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img src="" id="lightboxImg">
+</div>
+
+<section id="promo" class="promo-section">
+  <h2>🔥 Promo Spesial Ramadan</h2>
+  <img src="promo.png" onclick="openLightbox(this.src)" alt="Promo Beli Rumah Free Umrah">
+</section>
+
+<section style="padding:40px 20px 80px; text-align:center;">
+  <h2 style="margin-bottom:30px; color:var(--primary);">Highlight Visual Rumah</h2>
+  <div style="max-width:950px; margin:auto; border-radius:25px; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,0.15); cursor:pointer;" onclick="openLightbox(document.getElementById('slideImg').src)">
+    <img id="slideImg" src="1.png" style="width:100%; display:block; transition: 0.5s;">
+  </div>
+  <p id="slideCap" style="margin-top:20px; font-weight:600; font-size:1.2rem; color:var(--primary);">Fasad Rumah – Siap Huni</p>
+</section>
+
+<section id="tipe" class="section" style="background:var(--light); padding-bottom: 100px;">
+  <h2>Pilihan Tipe Unit</h2>
+  <div class="unit-grid">
+    <div class="unit" onclick="openLightbox('type nabawi.png')">
+      <img src="type nabawi.png">
+      <div class="content">
+        <h3>Type Nabawi</h3>
+        <div class="price">Rp 900 Jt</div>
+        <ul><li>✔ 3 Kamar Tidur | 2 KM</li><li>✔ Balkon + Smart Lock</li><li>✔ SHM Sudah Pecah</li></ul>
+      </div>
+    </div>
+    <div class="unit" onclick="openLightbox('type haramain.png')">
+      <img src="type haramain.png">
+      <div class="content">
+        <h3>Haramain</h3>
+        <div class="price">Rp 750 Jt</div>
+        <ul><li>✔ 2 Kamar Tidur | 1 KM</li><li>✔ Bangunan 1 Lantai</li><li>✔ Lokasi Sangat Strategis</li></ul>
+      </div>
+    </div>
+    <div class="unit" onclick="openLightbox('type quba.png')">
+      <img src="type quba.png">
+      <div class="content">
+        <h3>Type Quba</h3>
+        <div class="price">Rp 1,03 M</div>
+        <ul><li>✔ Tipe Terluas & Mewah</li><li>✔ Balkon Lebar</li><li>✔ Security 24 Jam</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="features-container">
+  <h3 class="features-title">Mengapa Pilih Selasar Madina Bekasi?</h3>
+  <div class="features-grid">
+    <div class="feature-card">
+      <h4>100% Syariah</h4>
+      <ul>
+        <li><span>✔</span> Tanpa Riba & Denda</li>
+        <li><span>✔</span> Tanpa Sita & Penalti</li>
+        <li><span>✔</span> Akad Murni Jual Beli</li>
+        <li><span>✔</span> Transaksi Berkah & Tenang</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h4>Lokasi Strategis</h4>
+      <ul>
+        <li><span>✔</span> 5 Menit ke Summarecon</li>
+        <li><span>✔</span> 8 Menit ke Stasiun LRT</li>
+        <li><span>✔</span> 15 Menit ke Akses Tol</li>
+        <li><span>✔</span> Dekat Masjid & Sekolah</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h4>Fasilitas & Kualitas</h4>
+      <ul>
+        <li><span>✔</span> One Gate System</li>
+        <li><span>✔</span> Keamanan 24 Jam</li>
+        <li><span>✔</span> Lingkungan Islami</li>
+        <li><span>✔</span> Bangunan Premium 2 Lantai</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="survey" class="section">
+  <div style="text-align:center; max-width:800px; margin: 0 auto 50px;">
+    <p style="font-size:1.5rem; font-weight:700; color:var(--primary); margin-bottom:15px;">"Kesempatan Terbatas Untuk Memiliki Hunian Berkah"</p>
+    <p style="color:#666; font-size:1.1rem;">Amankan masa depan keluarga Anda dalam lingkungan yang Islami dan Strategis sekarang juga.</p>
+  </div>
+  <div class="form-wrap">
+    <h2>Jadwalkan Survey</h2>
+    <input id="nama" placeholder="Nama Lengkap">
+    <input id="wa" placeholder="Nomor WhatsApp">
+    <textarea id="alamat" rows="3" placeholder="Alamat Domisili"></textarea>
+    <input id="tgl" type="date">
+    <button onclick="sendWA()">KIRIM JADWAL SURVEY VIA WA</button>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-slogan">"Membangun Peradaban dari Rumah, Mewujudkan Hunian Berkah"</span>
+  <p class="footer-text">Pilihan terbaik dari Mitra Thayibah untuk keluarga sakinah dengan sistem 100% Murni Syariah di Kota Bekasi.</p>
+  <div class="copyright">
+    © 2026 Mitra Thayibah Properti | Doku Propertindo.id @ All Rights Reserved.
+  </div>
+</footer>
+
+<a href="https://wa.me/628156743843?text=Assalamu'alaikum%20Admin%20Selasar%20Madina%20Bekasi,%20saya%20tertarik%20dengan%20unitnya.%20Mohon%20info%20detail%20dan%20jadwal%20survey." 
+   class="floating-wa" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+// Lightbox Zoom Function
+function openLightbox(src) {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  lbImg.src = src;
+  lb.style.display = 'flex';
+  setTimeout(() => lb.classList.add('active'), 10);
+}
+
+function closeLightbox() {
+  const lb = document.getElementById('lightbox');
+  lb.classList.remove('active');
+  setTimeout(() => lb.style.display = 'none', 300);
+}
+
+// Auto Slider
+const slides = [
+  {img:"1.png", cap:"Fasad Rumah – Siap Huni"},
+  {img:"2.png", cap:"Interior Rapi & Minimalis"},
+  {img:"3.png", cap:"Tangga Modern & Fungsional"},
+  {img:"4.png", cap:"Balkon Dengan Cahaya Alami"},
+  {img:"6.png", cap:"Kamar Mandi Bersih & Modern"},
+  {img:"spesifikasi.png", cap:"Spesifikasi Bangunan Berkualitas"}
+];
+let i = 0;
+setInterval(() => {
+  i = (i + 1) % slides.length;
+  const imgEl = document.getElementById("slideImg");
+  if(imgEl){
+    imgEl.style.opacity = '0';
+    setTimeout(() => {
+      imgEl.src = slides[i].img;
+      document.getElementById("slideCap").innerText = slides[i].cap;
+      imgEl.style.opacity = '1';
+    }, 300);
+  }
+}, 4000);
+
+// Form to WA Function
+function sendWA() {
+  const nama = document.getElementById('nama').value;
+  const wa = document.getElementById('wa').value;
+  const tgl = document.getElementById('tgl').value;
+  if(!nama || !wa) return alert("Mohon isi Nama dan Nomor WhatsApp.");
+
+  const msg = `Assalamu'alaikum Admin,%0A%0ASaya ingin menjadwalkan survey ke Selasar Madina Bekasi.%0A%0A*Data Calon Buyer:*%0A- Nama: ${nama}%0A- WA: ${wa}%0A- Rencana Survey: ${tgl}%0A%0AMohon konfirmasi jadwalnya. Terima kasih.`;
+  window.open("https://wa.me/628156743843?text=" + msg);
+}
+</script>
+
+</body>
+</html>
